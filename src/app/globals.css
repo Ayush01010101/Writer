@@ -175,6 +175,10 @@ body {
   letter-spacing: var(--tracking-normal);
 }
 
+.check{
+  border:2px solid white;
+}
+
 @layer base {
   * {
     @apply border-border outline-ring/50;
@@ -183,3 +187,4 @@ body {
     @apply bg-background text-foreground;
   }
 }
+
